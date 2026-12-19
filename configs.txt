@@ -2,9 +2,6 @@ nvim|.config/nvim
 picom|.config/picom
 rofi|.config/rofi
 sxhkd|.config/sxhkd
-dwm|.config/dwm
-slstatus|.config/slstatus
-st|.config/st
 dunst|.config/dunst
 mango|.config/mango
 niri|.config/niri
