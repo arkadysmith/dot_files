@@ -1,8 +1,8 @@
-nvim|.config/nvim
-picom|.config/picom
-rofi|.config/rofi
-sxhkd|.config/sxhkd
-dunst|.config/dunst
-mango|.config/mango
-niri|.config/niri
+nvim|dot_config/nvim
+picom|dot_config/picom
+rofi|dot_config/rofi
+sxhkd|dot_config/sxhkd
+dunst|dot_config/dunst
+mango|dot_config/mango
+niri|dot_config/niri
 
