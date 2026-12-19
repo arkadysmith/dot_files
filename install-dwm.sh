@@ -2,8 +2,8 @@
 #DWM Setup
 cd ~/
 git clone https://git.suckless.org/dwm &
-git clone https://git.suckless.org/st
-git clone https://git.suckless.org/slstatus
+git clone https://git.suckless.org/st &
+git clone https://git.suckless.org/slstatus &
 
 echo "Now build DWM and restart"
 
