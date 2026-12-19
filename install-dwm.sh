@@ -1,6 +1,7 @@
 #!/bin/bash
 #DWM Setup
 cd ~/
+sudo apt-get update &
 git clone https://git.suckless.org/dwm &
 git clone https://git.suckless.org/st &
 git clone https://git.suckless.org/slstatus &
