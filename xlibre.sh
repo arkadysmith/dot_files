@@ -1,6 +1,6 @@
 #!/bin/bash
 sudo apt-get update &
-sudo apt-get install -y ca-certificates curl &
+sudo apt-get install -y ca-certificates curl build-essential libx11-dev libxft-dev libxinerama-dev &
 sudo install -m 0755 -d /etc/apt/keyrings &
 curl -fsSL https://xlibre-deb.github.io/key.asc | sudo tee /etc/apt/keyrings/xlibre-deb.asc &
 sudo chmod a+r /etc/apt/keyrings/xlibre-deb.asc &
@@ -12,7 +12,6 @@ Components: main
 Architectures: $(dpkg --print-architecture)
 Signed-By: /etc/apt/keyrings/xlibre-deb.asc
 EOF
-&&
-sudo apt-get update &&
-sudo apt-get install xlibre &&
-sudo apt-get install build-essential libx11-dev libxft-dev libxinerama-dev &&
+&
+sudo apt-get update &
+sudo apt-get install xlibre &
