@@ -1,7 +1,7 @@
 #!/bin/bash
 #DWM Setup
 cd ~/
-sudo apt-get update & sudo apt-get install dunst picom
+sudo apt-get update & sudo apt-get install pcmanfm dunst picom
 git clone https://git.suckless.org/dwm &
 git clone https://git.suckless.org/st &
 git clone https://git.suckless.org/slstatus &
